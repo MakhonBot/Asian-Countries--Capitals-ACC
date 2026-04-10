@@ -62,7 +62,7 @@ while True:
     else:
         print("\nnot found!")
 
-    again = input("Wanna do another country? 😎 Yes/No...").title()
+    again = input("Wanna do another country? Yes/No...").title()
     if again == "No":
         print("Thanks for using ACC (ASIAN COUNTRIES'S CAPITALS)! 😊")
         break
